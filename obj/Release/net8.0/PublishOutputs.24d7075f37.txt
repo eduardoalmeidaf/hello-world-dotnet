@@ -1,0 +1,7 @@
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\HelloWorldApp.exe
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\appsettings.Development.json
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\appsettings.json
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\HelloWorldApp.dll
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\HelloWorldApp.deps.json
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\HelloWorldApp.runtimeconfig.json
+E:\Eduardo\Github\hello-world-net\HelloWorldApp\bin\Release\net8.0\publish\HelloWorldApp.pdb
